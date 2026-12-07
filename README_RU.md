@@ -9,10 +9,10 @@
   <img src="https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-00FF88?style=flat-square" alt="Русский" />
 </p>
 
-[![Minecraft](https://img.shields.io/badge/Minecraft-1.14%20--%2026.3%2B-00FF88?style=for-the-badge&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.20%20--%2026.3%2B-00FF88?style=for-the-badge&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
 [![Modrinth](https://img.shields.io/badge/Modrinth-Скачать-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/datapack/better-blast-furnace)
 [![CurseForge](https://img.shields.io/badge/CurseForge-Скачать-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/data-packs/better-blast-furnace-x1miyastudio)
-[![Recipes](https://img.shields.io/badge/Новых_рецептов-47-orange?style=for-the-badge)](https://github.com/X1miyaStudio/Better-Blast-Furnuce)
+[![Recipes](https://img.shields.io/badge/Новых_рецептов-45-orange?style=for-the-badge)](https://github.com/X1miyaStudio/Better-Blast-Furnuce)
 [![Type](https://img.shields.io/badge/Тип-Ванильный_датапак-blue?style=for-the-badge)](https://github.com/X1miyaStudio/Better-Blast-Furnuce)
 [![Studio](https://img.shields.io/badge/Студия-X1miyaStudio-064E3B?style=for-the-badge)](https://t.me/X1miyaStudio)
 
@@ -20,7 +20,7 @@
 
 <p align="center">
   <b>Почему этого нет в ванильном Minecraft?</b><br/>
-  Плавильная печь — один из самых недооценённых блоков игры. Этот датапак расширяет её функционал 47 логичными высокотемпературными рецептами переплавки.
+  Плавильная печь — один из самых недооценённых блоков игры. Этот датапак расширяет её функционал 45 логичными высокотемпературными рецептами переплавки.
 </p>
 
 </div>
@@ -86,8 +86,7 @@
 ### ⚔️ Инструменты и броня → Материалы
 | Вход | Выход |
 |---|---|
-| Железные инструменты / броня / кольчуга | Кусочек железа (Iron Nugget) |
-| Золотые инструменты / броня / часы | Кусочек золота (Gold Nugget) |
+| Часы (Clock) | Кусочек золота (Gold Nugget) |
 | Алмазные инструменты / броня | Алмаз (Diamond) |
 | Незеритовые инструменты / броня | Незеритовый слиток (Netherite Ingot) |
 
@@ -100,12 +99,12 @@
 
 ## 🕹️ Совместимость и установка
 
-- ✅ **Minecraft 1.14 – 26.3+** — единый мультиверсионный `.zip` файл благодаря нативной системе **Overlays** (`overlay_1_21_2`).
+- ✅ **Minecraft 1.20 – 26.3+** — единый мультиверсионный `.zip` файл благодаря нативной системе **Overlays** (`overlay_1_20_5`, `overlay_1_21_2`).
 - ✅ **Без модов** — абсолютно чистый ванильный датапак.
 - ✅ **Одиночная игра и мультиплеер** — работает на любом сервере (Vanilla, Fabric, Forge, NeoForge, Paper, Purpur).
 
 ### Установка
-1. Скачайте `.zip` файл ([Modrinth](https://modrinth.com/datapack/better-blast-furnace), [CurseForge](https://www.curseforge.com/minecraft/data-packs/better-blast-furnace-x1miyastudio) или `Better Blast Furnace v2.zip` из релизов).
+1. Скачайте `.zip` файл ([Modrinth](https://modrinth.com/datapack/better-blast-furnace), [CurseForge](https://www.curseforge.com/minecraft/data-packs/better-blast-furnace-x1miyastudio) или [GitHub Releases](https://github.com/X1miyaStudio/Better-Blast-Furnuce/releases)).
 2. Поместите его в папку `datapacks` вашего мира.
 3. Выполните команду `/reload` в игре (или создайте новый мир).
 
