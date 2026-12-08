@@ -30,6 +30,6 @@
     }
   ],
   "result": "minecraft:diamond",
-  "experience": 100.0,
-  "cookingtime": 200
+  "experience": 0.1,
+  "cookingtime": 100
 }

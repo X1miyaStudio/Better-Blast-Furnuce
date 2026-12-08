@@ -30,6 +30,6 @@
     }
   ],
   "result": "minecraft:netherite_ingot",
-  "experience": 150.0,
-  "cookingtime": 700
+  "experience": 1.0,
+  "cookingtime": 100
 }

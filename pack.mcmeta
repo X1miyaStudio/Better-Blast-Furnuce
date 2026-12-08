@@ -7,10 +7,19 @@
     },
     "min_format": 15,
     "max_format": 150,
-    "description": "§4§lBetter Blast Furnace §r§7| §bAll Versions (1.14 - 26.3+)"
+    "description": "§4§lBetter Blast Furnace §r§7| §b1.20 - 26.3+"
   },
   "overlays": {
     "entries": [
+      {
+        "formats": {
+          "min_inclusive": 41,
+          "max_inclusive": 47
+        },
+        "min_format": 41,
+        "max_format": 47,
+        "directory": "overlay_1_20_5"
+      },
       {
         "formats": {
           "min_inclusive": 57,
