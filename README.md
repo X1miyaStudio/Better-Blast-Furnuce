@@ -10,7 +10,6 @@
 </p>
 
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.20%20--%2026.3%2B-00FF88?style=for-the-badge&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
-[![Modrinth](https://img.shields.io/badge/Modrinth-Download-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/datapack/better-blast-furnace)
 [![CurseForge](https://img.shields.io/badge/CurseForge-Download-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/data-packs/better-blast-furnace-x1miyastudio)
 [![Recipes](https://img.shields.io/badge/Added_Recipes-45_New-orange?style=for-the-badge)](https://github.com/X1miyaStudio/Better-Blast-Furnuce)
 [![Type](https://img.shields.io/badge/Type-Pure_Vanilla_Datapack-blue?style=for-the-badge)](https://github.com/X1miyaStudio/Better-Blast-Furnuce)
@@ -104,7 +103,7 @@
 - ✅ **Singleplayer & Multiplayer** — works on any server (Vanilla, Fabric, Forge, NeoForge, Paper, Purpur).
 
 ### Installation
-1. Download the `.zip` archive from [Modrinth](https://modrinth.com/datapack/better-blast-furnace), [CurseForge](https://www.curseforge.com/minecraft/data-packs/better-blast-furnace-x1miyastudio), or [GitHub Releases](https://github.com/X1miyaStudio/Better-Blast-Furnuce/releases).
+1. Download the `.zip` archive from [CurseForge](https://www.curseforge.com/minecraft/data-packs/better-blast-furnace-x1miyastudio) or [GitHub Releases](https://github.com/X1miyaStudio/Better-Blast-Furnuce/releases).
 2. Place it inside `<world>/datapacks/`.
 3. Run `/reload` in-game (or create a new world).
 
@@ -114,7 +113,6 @@
 
 © 2026 **[X1miyaStudio](https://github.com/X1miyaStudio)** · All Rights Reserved
 
-[![Modrinth](https://img.shields.io/badge/Modrinth-Download-00AF5C?style=flat-square&logo=modrinth&logoColor=white)](https://modrinth.com/datapack/better-blast-furnace)
 [![CurseForge](https://img.shields.io/badge/CurseForge-Download-F16436?style=flat-square&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/data-packs/better-blast-furnace-x1miyastudio)
 [![Telegram](https://img.shields.io/badge/Telegram-@X1miyaStudio-blue?style=flat-square&logo=telegram)](https://t.me/X1miyaStudio)
 [![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/pwk6X8ecNJ)
